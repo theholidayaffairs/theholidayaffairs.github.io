@@ -123,9 +123,9 @@ window.THA_TOURS = {
       "key": "kolkata",
       "name": "Kolkata",
       "group": "more",
-      "url": "",
-      "status": "soon",
-      "duration": ""
+      "url": "tours/kolkata-city-of-heritage/index.html",
+      "status": "live",
+      "duration": "3N / 4D"
     },
     {
       "key": "andaman",
@@ -155,9 +155,9 @@ window.THA_TOURS = {
       "key": "varkala-kovalam",
       "name": "Varkala & Kovalam",
       "group": "beach",
-      "url": "",
-      "status": "soon",
-      "duration": ""
+      "url": "tours/varkala-kovalam-tour-package/index.html",
+      "status": "live",
+      "duration": "4N / 5D"
     },
     {
       "key": "bhutan",

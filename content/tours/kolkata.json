@@ -1,0 +1,195 @@
+{
+  "key": "kolkata",
+  "title": "Kolkata – The City of Heritage",
+  "intro": [
+    "Discover the City of Heritage with The Holiday Affairs. Explore the timeless charm of Kolkata with our 3 Nights / 4 Days Kolkata tour package.",
+    "Discover magnificent colonial architecture, historic landmarks, iconic bridges, spiritual attractions and the vibrant cultural traditions of the City of Joy.",
+    "Explore Kolkata's famous heritage and cultural attractions, experience traditional Bengali hospitality and enjoy a memorable city holiday with The Holiday Affairs."
+  ],
+  "highlights_title": "Kolkata Tour Highlights",
+  "highlights": [
+    "Explore the magnificent Victoria Memorial",
+    "Visit the historic Indian Museum and St. Paul's Cathedral",
+    "Discover Dakshineswar Kali Temple and Belur Math",
+    "Explore Jorasanko Thakur Bari and College Street",
+    "Experience the traditional craftsmanship of Kumartuli",
+    "See the iconic Howrah Bridge and Prinsep Ghat",
+    "Visit Kalighat Kali Temple",
+    "Discover Kolkata's famous heritage and cultural attractions"
+  ],
+  "itinerary_title": "Kolkata Tour Package – 3 Nights / 4 Days Itinerary",
+  "days": [
+    {
+      "day": 1,
+      "title": "Arrival in Kolkata – Colonial Heritage Tour",
+      "overnight": "Kolkata",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Arrive in Kolkata and transfer to your hotel. After freshening up, begin exploring the city's colonial heritage."
+        },
+        {
+          "type": "p",
+          "text": "Visit the magnificent Victoria Memorial, St. Paul's Cathedral and the historic Indian Museum. Later, enjoy the beautiful riverside atmosphere at Prinsep Ghat."
+        },
+        {
+          "type": "p",
+          "text": "Return to your hotel after sightseeing."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Dakshineswar and Belur Math – Spiritual Kolkata",
+      "overnight": "Kolkata",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, proceed to Dakshineswar Kali Temple, an important spiritual landmark associated with Sri Ramakrishna Paramahamsa."
+        },
+        {
+          "type": "p",
+          "text": "Continue to Belur Math, the headquarters of the Ramakrishna Math and Mission. Explore its peaceful surroundings and distinctive architecture before returning to the hotel."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "North Kolkata Heritage and Cultural Exploration",
+      "overnight": "Kolkata",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, explore Jorasanko Thakur Bari, the ancestral home of Rabindranath Tagore."
+        },
+        {
+          "type": "p",
+          "text": "Visit College Street, famous for its historic bookstores and the iconic Indian Coffee House."
+        },
+        {
+          "type": "p",
+          "text": "Continue to Kumartuli to discover the traditional craft of clay idol-making. Later, explore the iconic Howrah Bridge and Mallick Ghat Flower Market."
+        },
+        {
+          "type": "p",
+          "text": "Return to your hotel after the day's sightseeing."
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "Kalighat Temple – Departure",
+      "overnight": "",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, visit Kalighat Kali Temple, one of Kolkata's most renowned religious landmarks."
+        },
+        {
+          "type": "p",
+          "text": "If time permits, visit Mother House, associated with Mother Teresa."
+        },
+        {
+          "type": "p",
+          "text": "Later, transfer to the railway station or airport for your onward journey with wonderful memories of Kolkata."
+        },
+        {
+          "type": "p",
+          "text": "Tour concludes."
+        }
+      ]
+    }
+  ],
+  "extra_sections": [
+    {
+      "title": "Experience the Culture and Traditions of Kolkata",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kolkata is much more than its historical monuments. The city is deeply connected with literature, music, theatre, cinema, art and festivals."
+        },
+        {
+          "type": "p",
+          "text": "Durga Puja is one of the city's most celebrated festivals, transforming neighbourhoods into spectacular displays of creativity, devotion and community spirit."
+        },
+        {
+          "type": "p",
+          "text": "Visitors can also explore traditional Bengali cuisine, local markets, cultural institutions and the city's famous street-food scene."
+        }
+      ]
+    }
+  ],
+  "best_time": {
+    "title": "Best Time to Visit Kolkata",
+    "intro": [
+      "October to March is generally considered a pleasant period for Kolkata sightseeing. October and November are especially attractive for travellers interested in experiencing Durga Puja celebrations."
+    ],
+    "seasons": [
+      {
+        "name": "October to March",
+        "text": "A generally pleasant period for exploring Kolkata's heritage attractions, temples, museums and cultural neighbourhoods. October and November are especially appealing for visitors who wish to experience the city's Durga Puja celebrations."
+      }
+    ],
+    "notes": []
+  },
+  "faq_title": "Frequently Asked Questions – Kolkata Tour Package",
+  "faq": [],
+  "why": {
+    "title": "Why Visit Kolkata with The Holiday Affairs?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Whether you are planning a heritage holiday, a cultural exploration or a short city break, Kolkata has something special to offer every traveller."
+      },
+      {
+        "type": "h",
+        "text": "Explore Rich Heritage and Architecture"
+      },
+      {
+        "type": "p",
+        "text": "Explore the city's rich colonial and architectural heritage and discover famous historical monuments and museums."
+      },
+      {
+        "type": "h",
+        "text": "Experience Bengali Culture and Traditions"
+      },
+      {
+        "type": "p",
+        "text": "Experience the vibrant traditions of Bengali culture and discover traditional art, literature and cultural neighbourhoods."
+      },
+      {
+        "type": "h",
+        "text": "Discover Spiritual Landmarks"
+      },
+      {
+        "type": "p",
+        "text": "Visit iconic temples and spiritual landmarks, including Dakshineswar Kali Temple, Belur Math and Kalighat Kali Temple."
+      },
+      {
+        "type": "h",
+        "text": "Enjoy Authentic Bengali Food"
+      },
+      {
+        "type": "p",
+        "text": "Enjoy authentic Bengali food, famous local sweets and Kolkata's much-loved street-food scene."
+      },
+      {
+        "type": "h",
+        "text": "Plan Your Kolkata Holiday with The Holiday Affairs"
+      },
+      {
+        "type": "p",
+        "text": "Explore the historical landmarks, discover the city's artistic traditions and experience the warmth of Bengali hospitality with The Holiday Affairs."
+      },
+      {
+        "type": "p",
+        "text": "We handle all your holiday affairs!"
+      }
+    ]
+  },
+  "seo": {
+    "title": "Kolkata – The City of Heritage | Explore Kolkata",
+    "description": "Explore Kolkata, the City of Heritage. Discover Victoria Memorial, Howrah Bridge, historic landmarks, cultural attractions, famous food and unforgettable sightseeing experiences.",
+    "slug": "kolkata-city-of-heritage"
+  }
+}

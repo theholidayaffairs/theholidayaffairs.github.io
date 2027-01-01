@@ -6,14 +6,14 @@
 window.THA_CONFIG = {
   "siteUrl": "https://www.theholidayaffairs.com",
   "phones": [
-   // { "label": "Phone 1", "display": "+91 89103 24860", "tel": "+918910324860" },
-    { "label": "Phone", "display": "+91 89103 24860", "tel": "+918910324860" }
+   { "label": "Phone 1", "display": "+91 89103 24860", "tel": "+918910324860" },
+    { "label": "Phone 2", "display": "+91 87773 65841", "tel": "+918777365841" }
   ],
   "whatsapp": "918910324860",
   "whatsappDefaultText": "Hi! I am interested in your travel services.",
   "addresses": [
-    //{ "label": "Office Address1", "lines": ["176, Nagarukhra - Habra Rd", "Habra", "Ranaghat, West Bengal – 741201"] },
-    { "label": "Office Address", "lines": ["176, Nagarukhra - Habra Rd", "Habra", "Ranaghat, West Bengal – 741201"] }
+    { "label": "Office Address 01", "lines": ["Kolkata, West Bengal, India"] },
+    { "label": "Office Address 02", "lines": ["Nagarukhra Haringhata, Nadia, Habra", "West Bengal, India"] }
   ],
   "social": {
     "facebook": "https://www.facebook.com/p/The-Holiday-Affairs-61591489465395/",
