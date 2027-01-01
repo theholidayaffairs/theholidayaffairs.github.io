@@ -4,13 +4,23 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const cfg = window.THA_CONFIG || { phones: [], addresses: [], social: {} };
   const R = window.THA_ROOT || "/";
-  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const esc = (s) =>
+    String(s).replace(
+      /[&<>"]/g,
+      (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c],
+    );
 
   const addresses = cfg.addresses
-    .map((a) => `<div class="footer-address"><i class="fas fa-map-marker-alt" aria-hidden="true"></i><div><strong>${esc(a.label)}</strong><br>${a.lines.map(esc).join("<br>")}</div></div>`)
+    .map(
+      (a) =>
+        `<div class="footer-address"><i class="fas fa-map-marker-alt" aria-hidden="true"></i><div><strong>${esc(a.label)}</strong><br>${a.lines.map(esc).join("<br>")}</div></div>`,
+    )
     .join("");
   const phones = cfg.phones
-    .map((p) => `<li><a href="tel:${esc(p.tel)}"><i class="fas fa-phone-alt" aria-hidden="true"></i>${esc(p.display)}</a></li>`)
+    .map(
+      (p) =>
+        `<li><a href="tel:${esc(p.tel)}"><i class="fas fa-phone-alt" aria-hidden="true"></i>${esc(p.display)}</a></li>`,
+    )
     .join("");
 
   placeholder.innerHTML = `
@@ -30,6 +40,7 @@ document.addEventListener("DOMContentLoaded", function () {
             <h5 class="footer-title" role="button" data-bs-toggle="modal" data-bs-target="#contactModal">Contact Us</h5>
             ${addresses}
             <ul class="list-unstyled footer-phones">${phones}</ul>
+            <ul><b>Service Area:</b> Pan India<br><b>Business Type:</b> Online Travel Agency</ul>
           </div>
           <div class="col-sm-6 col-lg-3">
             <h5 class="footer-title">Quick Links</h5>

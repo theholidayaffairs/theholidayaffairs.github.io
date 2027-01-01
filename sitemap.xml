@@ -53,6 +53,10 @@
         <priority>0.9</priority>
     </url>
     <url>
+        <loc>https://www.theholidayaffairs.com/tours/kolkata-city-of-heritage/</loc>
+        <priority>0.9</priority>
+    </url>
+    <url>
         <loc>https://www.theholidayaffairs.com/tours/andaman-tour-package-6-nights-7-days/</loc>
         <priority>0.9</priority>
     </url>
@@ -62,6 +66,10 @@
     </url>
     <url>
         <loc>https://www.theholidayaffairs.com/tours/goa-tour-package-5-nights-6-days/</loc>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://www.theholidayaffairs.com/tours/varkala-kovalam-tour-package/</loc>
         <priority>0.9</priority>
     </url>
     <url>
