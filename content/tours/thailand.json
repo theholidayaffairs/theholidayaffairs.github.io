@@ -1,0 +1,372 @@
+{
+  "title": "Thailand – Sea Sand and Tropical Bliss",
+  "intro": [
+    "Looking for an exciting international holiday filled with beautiful beaches, vibrant nightlife, shopping and unforgettable experiences? Discover Thailand with The Holiday Affairs and enjoy a memorable journey through the lively city of Bangkok and the beautiful coastal destination of Pattaya.",
+    "Our Thailand tour package – 6 Nights / 7 Days combines the best of city sightseeing, island excursions, cultural attractions and leisure experiences. From exploring Bangkok's famous temples and shopping districts to enjoying the beautiful beaches of Pattaya, this holiday offers something for every traveller.",
+    "Whether you are planning a family vacation, honeymoon, friends' getaway or an international holiday for the first time, we can customise your Thailand itinerary according to your preferences and budget."
+  ],
+  "highlights_title": "Tour Highlights",
+  "highlights": [
+    "Explore the vibrant city of Bangkok.",
+    "Visit the famous Golden Buddha and Marble Temple.",
+    "Enjoy a memorable Coral Island excursion from Pattaya.",
+    "Experience beautiful beaches and tropical surroundings.",
+    "Enjoy the famous Alcazar Cabaret Show in Pattaya.",
+    "Explore Bangkok's shopping malls and local markets.",
+    "Choose optional experiences such as Safari World and Marine Park.",
+    "Enjoy a combination of sightseeing, entertainment and leisure."
+  ],
+  "itinerary_title": "Detailed Thailand Itinerary – 6 Nights / 7 Days",
+  "days": [
+    {
+      "day": 1,
+      "title": "Kolkata – Bangkok – Transfer to Pattaya",
+      "overnight": "Pattaya",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Arrive at Bangkok's Suvarnabhumi International Airport after your flight from Kolkata. Meet your transfer representative and proceed towards Pattaya, a popular coastal destination known for its beaches, entertainment and lively atmosphere."
+        },
+        {
+          "type": "p",
+          "text": "On arrival, check in to your hotel and relax after your journey."
+        },
+        {
+          "type": "p",
+          "text": "In the evening, you can explore the nearby market areas or enjoy a leisurely walk around Pattaya."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Coral Island Tour with Lunch",
+      "overnight": "Pattaya",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, proceed for an exciting excursion to Coral Island, locally known as Koh Larn."
+        },
+        {
+          "type": "p",
+          "text": "Enjoy a speedboat ride across the beautiful blue waters and discover the island's sandy beaches and tropical surroundings."
+        },
+        {
+          "type": "p",
+          "text": "You can spend time relaxing on the beach or enjoy optional water sports such as:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Parasailing",
+            "Underwater sea walking",
+            "Banana boat ride",
+            "Jet skiing"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Water sports are optional and payable directly or as per the selected package. Activities are subject to weather and sea conditions."
+        },
+        {
+          "type": "p",
+          "text": "Enjoy lunch as per the confirmed excursion arrangement and return to Pattaya in the afternoon."
+        },
+        {
+          "type": "p",
+          "text": "The evening is free to explore the city or enjoy local shopping."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Pattaya City Sightseeing and Alcazar Show",
+      "overnight": "Pattaya",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, proceed for Pattaya sightseeing."
+        },
+        {
+          "type": "p",
+          "text": "Visit some of the city's popular attractions, which may include:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Pattaya Viewpoint",
+            "Big Buddha Temple",
+            "Pattaya Beach",
+            "Local shopping areas",
+            "Gems Gallery, subject to the selected sightseeing arrangement"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In the evening, enjoy the famous Alcazar Cabaret Show, known for its colourful costumes, music, dance performances and elaborate stage productions."
+        },
+        {
+          "type": "p",
+          "text": "Return to your hotel after the show."
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "Pattaya – Bangkok Transfer and City Exploration",
+      "overnight": "Bangkok",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, check out from your Pattaya hotel and proceed towards Bangkok."
+        },
+        {
+          "type": "p",
+          "text": "On arrival, check in to your hotel and relax."
+        },
+        {
+          "type": "p",
+          "text": "Later, explore some of Bangkok's popular shopping and entertainment areas:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Siam Paragon",
+            "CentralWorld",
+            "MBK Shopping Centre",
+            "Pratunam Market",
+            "Asiatique The Riverfront"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Enjoy an evening of shopping, local food and the vibrant atmosphere of Bangkok."
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "Bangkok City and Temple Tour",
+      "overnight": "Bangkok",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, proceed for a city and temple sightseeing tour of Bangkok."
+        },
+        {
+          "type": "h",
+          "text": "Explore some of the city's famous cultural attractions:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Wat Traimit – Temple of the Golden Buddha",
+            "Wat Benchamabophit – Marble Temple",
+            "Wat Pho – Temple of the Reclining Buddha, subject to the selected sightseeing arrangement",
+            "Chinatown",
+            "Local markets"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Discover Bangkok's cultural heritage, traditional architecture and religious landmarks."
+        },
+        {
+          "type": "p",
+          "text": "Return to the hotel after sightseeing."
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "Safari World and Marine Park – Optional Excursion",
+      "overnight": "Bangkok",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, enjoy a full-day excursion to Safari World and Marine Park, one of Bangkok's popular family attractions."
+        },
+        {
+          "type": "h",
+          "text": "The attraction generally includes two main sections:"
+        },
+        {
+          "type": "p",
+          "text": "Safari Park: Enjoy a drive-through wildlife experience where visitors can observe animals in large open habitats from designated vehicles."
+        },
+        {
+          "type": "p",
+          "text": "Marine Park: Explore animal exhibits and scheduled shows, subject to the park's current operating programme."
+        },
+        {
+          "type": "p",
+          "text": "Spend the day enjoying the attractions before returning to your hotel."
+        },
+        {
+          "type": "p",
+          "text": "Note: Safari World and Marine Park can be included as an optional sightseeing addition. Entry tickets and transfers should be confirmed separately in the final quotation."
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "Bangkok – Kolkata Departure",
+      "overnight": "",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, check out from your hotel and transfer to Bangkok Airport for your return flight to Kolkata."
+        },
+        {
+          "type": "p",
+          "text": "Your memorable Thailand holiday comes to an end with wonderful memories of beaches, city attractions, shopping and entertainment."
+        },
+        {
+          "type": "p",
+          "text": "Tour ends with happy memories!"
+        }
+      ]
+    }
+  ],
+  "extra_sections": [],
+  "best_time": {
+    "title": "Best Time to Visit Thailand",
+    "intro": [
+      "Thailand can be visited throughout the year, but the weather varies across its regions."
+    ],
+    "seasons": [
+      {
+        "name": "November to February",
+        "text": "Generally a popular period for Bangkok and Pattaya holidays, with comparatively comfortable weather."
+      },
+      {
+        "name": "March to May",
+        "text": "Hotter months, suitable for travellers who enjoy beach holidays and city experiences, provided they are comfortable with the heat."
+      },
+      {
+        "name": "June to October",
+        "text": "Rainy season in many parts of Thailand. Travellers can still enjoy city sightseeing, but outdoor excursions and island activities may be affected by weather."
+      }
+    ],
+    "notes": []
+  },
+  "faq_title": "Frequently Asked Questions – Thailand Tour Package",
+  "faq": [
+    {
+      "q": "How many days are sufficient for a Thailand tour?",
+      "a": [
+        {
+          "type": "p",
+          "text": "A 6 Nights / 7 Days holiday is a good option for exploring Bangkok and Pattaya, including city sightseeing, Coral Island and leisure experiences."
+        }
+      ]
+    },
+    {
+      "q": "How can I travel from Kolkata to Thailand?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Travellers can fly from Kolkata to Bangkok. Direct and connecting flight options depend on the airline and travel date."
+        }
+      ]
+    },
+    {
+      "q": "Is Thailand suitable for a family holiday?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Yes a Thailand family trip would be great. Thailand offers beaches, shopping, cultural attractions, wildlife parks and entertainment options suitable for different age groups."
+        }
+      ]
+    },
+    {
+      "q": "Is Coral Island included in the Thailand package?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Yes, Coral Island is included in this sample itinerary. The boat transfer, lunch and optional water sports should be checked against the final Thailand package inclusions."
+        }
+      ]
+    },
+    {
+      "q": "Can I customise the Thailand tour package?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Yes. You can customise the hotel category, sightseeing, transfers, duration and destinations according to your preferences and budget."
+        }
+      ]
+    },
+    {
+      "q": "Is Safari World included in the Thailand trip?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Safari World and Marine Park are suggested as an optional excursion. Tickets and transfers can be added to your final package."
+        }
+      ]
+    },
+    {
+      "q": "What is the currency used in Thailand?",
+      "a": [
+        {
+          "type": "p",
+          "text": "The official currency is the Thai Baht (THB). Travellers should arrange suitable currency exchange or permitted international payment methods before and during their trip."
+        }
+      ]
+    },
+    {
+      "q": "Do Indian citizens need a visa for Thailand?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Under the rules announced by the Royal Thai Embassy in New Delhi, Indian ordinary passport holders are eligible for a 30-day visa exemption for tourism from 15 September 2026, until further announcement. Entry requirements should always be checked before departure."
+        }
+      ]
+    },
+    {
+      "q": "What is the best time to visit Bangkok and Pattaya?",
+      "a": [
+        {
+          "type": "p",
+          "text": "November to February is generally a popular period because of relatively comfortable weather. Thailand can be visited throughout the year, although rain and heat may affect sightseeing."
+        }
+      ]
+    },
+    {
+      "q": "Can Thailand be combined with Phuket or Krabi?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Yes. Travellers with more time can combine Bangkok with Phuket, Krabi or other island destinations. A longer itinerary is recommended to enjoy these destinations comfortably."
+        }
+      ]
+    }
+  ],
+  "why": {
+    "title": "Why Book Your Thailand Holiday with The Holiday Affairs?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "At The Holiday Affairs, we believe every holiday should be planned around the traveller's interests, comfort and budget."
+      },
+      {
+        "type": "p",
+        "text": "We help you plan customised Thailand holidays with suitable accommodation, sightseeing arrangements and transfers. Whether you are looking for a family vacation, a romantic escape or an exciting trip with friends, we can help you create an itinerary that suits your requirements."
+      },
+      {
+        "type": "p",
+        "text": "From the bustling streets of Bangkok to the beautiful beaches of Pattaya, let us help you plan a memorable international holiday."
+      },
+      {
+        "type": "h",
+        "text": "Plan Your Thailand Holiday with The Holiday Affairs"
+      }
+    ]
+  },
+  "seo": {
+    "title": "Thailand Tour Package | 6 Nights 7 Days",
+    "description": "Explore Thailand on a 6 Nights 7 Days tour covering Bangkok and Pattaya. Enjoy Coral Island, city sightseeing, shopping and entertainment with The Holiday Affairs.",
+    "slug": "thailand-tour-package-6-nights-7-days"
+  },
+  "key": "thailand"
+}

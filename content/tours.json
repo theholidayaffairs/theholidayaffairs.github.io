@@ -1,0 +1,118 @@
+{
+  "groups": [
+    { "id": "northeast", "label": "Northeast India" },
+    { "id": "north", "label": "North India & Himalayas" },
+    { "id": "more", "label": "East & South India" },
+    { "id": "beach", "label": "Domestic Beach Special" },
+    { "id": "international", "label": "International" }
+  ],
+  "homeSections": [
+    {
+      "id": "domestic",
+      "title": "Our Specialised Domestic Destinations",
+      "subtitle": "Handpicked Indian holidays, thoughtfully planned around you.",
+      "tours": ["meghalaya", "arunachal-pradesh", "assam-kaziranga", "kashmir", "himachal-pradesh", "haridwar-dehradun-mussoorie"]
+    },
+    {
+      "id": "more-india",
+      "title": "More Holidays Across India",
+      "subtitle": "Offbeat escapes, wildlife adventures and timeless classics.",
+      "tours": ["kerala", "kaziranga-meghalaya", "wari-chora-meghalaya", "jim-corbett-kausani-nainital", "lansdowne-pauri-khirsu", "sundarbans", "kolkata"]
+    },
+    {
+      "id": "beach",
+      "title": "Domestic Beach Special",
+      "subtitle": "Turquoise lagoons, golden sands and island sunsets.",
+      "tours": ["andaman", "lakshadweep", "goa", "varkala-kovalam"]
+    },
+    {
+      "id": "international",
+      "title": "Our Specialised International Destinations",
+      "subtitle": "Discover the world beyond borders with The Holiday Affairs.",
+      "tours": ["bhutan", "thailand", "malaysia"]
+    }
+  ],
+  "tours": [
+    { "key": "meghalaya", "name": "Meghalaya", "group": "northeast", "duration": "4N / 5D",
+      "heading": "Meghalaya", "tagline": "The Sleeping Beauty",
+      "card": "Where the clouds come down to embrace the earth",
+      "images": { "1": "/Asset/img/destination/shillong.jpg", "2": "/Asset/img/destination/gallery/shillong/image1.jpeg",
+                  "3": "/Asset/img/destination/Cherrapunji.jpg", "4": "/Asset/img/destination/gallery/shillong/image2.jpeg",
+                  "5": "/Asset/img/destination/gallery/shillong/image3.jpeg", "6": "/Asset/img/destination/gallery/shillong/image4.jpeg",
+                  "7": "/Asset/img/destination/gallery/shillong/image5.jpeg", "8": "/Asset/img/destination/NorteastIndia.jpg" } },
+    { "key": "arunachal-pradesh", "name": "Arunachal Pradesh", "group": "northeast", "duration": "6N / 7D",
+      "heading": "Arunachal Pradesh", "tagline": "Where the Mountains Touch the Sky",
+      "card": "The land of first light and endless wonder",
+      "images": { "1": "/Asset/img/destination/ArunachalPradesh.jpg" } },
+    { "key": "assam-kaziranga", "name": "Assam & Kaziranga", "group": "northeast", "duration": "5N / 6D",
+      "heading": "Assam & Kaziranga", "tagline": "Where the River Meets the Wild",
+      "card": "Where the river meets the wild",
+      "images": { "1": "/Asset/img/destination/gallery/kaziranga/image3.jpg", "2": "/Asset/img/destination/gallery/kaziranga/image1.jpeg",
+                  "3": "/Asset/img/destination/gallery/kaziranga/image2.jpeg", "4": "/Asset/img/destination/assam&guwahati.jpeg" } },
+    { "key": "kaziranga-meghalaya", "name": "Kaziranga & Meghalaya", "group": "northeast", "duration": "5N / 6D",
+      "heading": "Kaziranga & Meghalaya", "tagline": "The Untamed & Enchanted Combo",
+      "card": "Wildlife of Assam meets the misty hills of Meghalaya",
+      "images": { "1": "/Asset/img/destination/gallery/kaziranga/image1.jpeg", "2": "/Asset/img/destination/gallery/kaziranga/image2.jpeg",
+                  "3": "/Asset/img/destination/shillong.jpg", "4": "/Asset/img/destination/Cherrapunji.jpg" } },
+    { "key": "wari-chora-meghalaya", "name": "Wari Chora & Meghalaya", "group": "northeast", "duration": "5N / 6D",
+      "heading": "Wari Chora & Meghalaya", "tagline": "The Hidden Gem of Northeast India",
+      "card": "The hidden canyon and waterfalls of offbeat Meghalaya" },
+
+    { "key": "kashmir", "name": "Kashmir", "group": "north", "duration": "6N / 7D",
+      "heading": "Kashmir", "tagline": "Paradise on Earth",
+      "card": "Valleys, lakes and spectacular mountain scenery" },
+    { "key": "himachal-pradesh", "name": "Himachal Pradesh", "group": "north", "duration": "6N / 7D",
+      "heading": "Himachal Pradesh", "tagline": "Pure Mountain Magic",
+      "card": "Where every valley feels like a dream" },
+    { "key": "haridwar-dehradun-mussoorie", "name": "Uttarakhand", "menuName": "Uttarakhand – Haridwar, Dehradun & Mussoorie",
+      "group": "north", "duration": "5N / 6D",
+      "heading": "Uttarakhand – Haridwar, Dehradun & Mussoorie", "tagline": "The Land Where Faith Meets the Clouds",
+      "card": "The land where faith meets the clouds" },
+    { "key": "jim-corbett-kausani-nainital", "name": "Jim Corbett, Kausani & Nainital", "group": "north", "duration": "6N / 7D",
+      "heading": "Jim Corbett, Kausani & Nainital", "tagline": "A Tale of Valley & Forest",
+      "card": "A tale of valley and forest in the Kumaon hills" },
+    { "key": "lansdowne-pauri-khirsu", "name": "Offbeat Uttarakhand", "menuName": "Offbeat Uttarakhand – Lansdowne, Pauri & Khirsu",
+      "group": "north", "duration": "5N / 6D",
+      "heading": "Lansdowne, Pauri & Khirsu", "tagline": "Offbeat Uttarakhand",
+      "card": "Lansdowne, Pauri & Khirsu – the quieter side of the hills" },
+
+    { "key": "kerala", "name": "Kerala", "group": "more", "duration": "6N / 7D",
+      "heading": "Kerala", "tagline": "Where Nature Writes Its Own Poetry",
+      "card": "Backwaters, tea gardens and tropical experiences" },
+    { "key": "sundarbans", "name": "Sundarbans", "group": "more", "duration": "2N / 3D",
+      "heading": "Sundarbans", "tagline": "Where the Royal Bengal Rules",
+      "card": "Mangrove forests, creeks and the land of the Royal Bengal tiger" },
+    { "key": "kolkata", "name": "Kolkata", "group": "more", "status": "soon",
+      "card": "The City of Joy – heritage, food and culture" },
+
+    { "key": "andaman", "name": "Andaman", "group": "beach", "duration": "6N / 7D",
+      "heading": "Andaman", "tagline": "Island Escapes & Coastal Experiences",
+      "card": "Turquoise waters, white sand beaches and coral reefs" },
+    { "key": "lakshadweep", "name": "Lakshadweep", "group": "beach", "duration": "5N / 6D",
+      "heading": "Lakshadweep", "tagline": "The Turquoise Beauty",
+      "card": "Crystal-clear lagoons and peaceful island life" },
+    { "key": "goa", "name": "Goa", "group": "beach", "duration": "5N / 6D",
+      "heading": "Goa", "tagline": "Beyond the Shore",
+      "card": "Beaches, culture and relaxing holidays" },
+    { "key": "varkala-kovalam", "name": "Varkala & Kovalam", "group": "beach", "status": "soon",
+      "card": "Cliff-top beaches and golden Kerala sunsets" },
+
+    { "key": "bhutan", "name": "Bhutan", "group": "international", "duration": "6N / 7D",
+      "heading": "Bhutan", "tagline": "The Last Shangri-La",
+      "card": "Himalayan culture and peaceful landscapes" },
+    { "key": "thailand", "name": "Thailand", "group": "international", "duration": "6N / 7D",
+      "heading": "Thailand", "tagline": "Sea, Sand and Tropical Bliss",
+      "card": "Beaches, islands and vibrant city experiences" },
+    { "key": "malaysia", "name": "Malaysia", "group": "international", "duration": "6N / 7D",
+      "heading": "Malaysia", "tagline": "From the Skylines to the Islands",
+      "card": "Modern cities, islands and family attractions" }
+  ],
+  "redirects": {
+    "destinations/northeastindia.html": "/#domestic",
+    "destinations/northeastindia/shillong.html": "meghalaya",
+    "destinations/northeastindia/cherrapunji.html": "meghalaya",
+    "destinations/northeastindia/arunachalpradesh.html": "arunachal-pradesh",
+    "destinations/northeastindia/kaziranga.html": "assam-kaziranga",
+    "destinations/northeastindia/assam&guwahati.html": "assam-kaziranga"
+  }
+}

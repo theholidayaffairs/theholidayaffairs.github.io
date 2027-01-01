@@ -1,0 +1,350 @@
+{
+  "title": "Andaman Tour Package",
+  "intro": [
+    "Imagine turquoise waters, white sandy beaches, beautiful coral reefs and peaceful island sunsets. The Andaman and Nicobar Islands offer a wonderful escape for travellers looking for a relaxing beach holiday with nature, adventure and history.",
+    "The Holiday Affairs brings you a customised Andaman tour package from Kolkata, covering Sri Vijaya Puram (Port Blair), Swaraj Dweep (Havelock Island) and Shaheed Dweep (Neil Island).",
+    "Explore the historic Cellular Jail, enjoy the natural beauty of Radhanagar Beach, discover the underwater world through optional water activities and experience the peaceful charm of Neil Island.",
+    "Whether you are planning a honeymoon, family holiday or trip with friends, this 6 Nights / 7 Days Andaman itinerary offers a memorable island experience."
+  ],
+  "highlights_title": "Tour Highlights",
+  "highlights": [
+    "Explore the historic Cellular Jail.",
+    "Enjoy the Light and Sound Show at Cellular Jail, subject to schedule.",
+    "Visit the beautiful Radhanagar Beach.",
+    "Experience the beaches of Havelock Island.",
+    "Explore the natural beauty of Neil Island.",
+    "Visit Bharatpur Beach and Laxmanpur Beach.",
+    "Enjoy optional snorkelling and scuba diving.",
+    "Experience inter-island ferry journeys.",
+    "Enjoy beautiful sunsets and peaceful beach surroundings."
+  ],
+  "itinerary_title": "Detailed Andaman Itinerary – 6 Nights / 7 Days",
+  "days": [
+    {
+      "day": 1,
+      "title": "Kolkata – Port Blair Arrival and Local Sightseeing",
+      "overnight": "Port Blair",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Arrive at Veer Savarkar International Airport in Sri Vijaya Puram (Port Blair) after your flight from Kolkata."
+        },
+        {
+          "type": "p",
+          "text": "Meet your transfer representative and proceed to your hotel. After check-in and some rest, explore the local attractions."
+        },
+        {
+          "type": "h",
+          "text": "Visit:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Cellular Jail",
+            "Corbyn's Cove Beach",
+            "Marina Park and nearby waterfront areas"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In the evening, attend the Light and Sound Show at Cellular Jail, subject to the operating schedule and ticket availability."
+        },
+        {
+          "type": "p",
+          "text": "Return to your hotel."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Port Blair – Havelock Island – Radhanagar Beach",
+      "overnight": "Havelock Island",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, check out and transfer to the harbour for your ferry to Swaraj Dweep (Havelock Island)."
+        },
+        {
+          "type": "p",
+          "text": "Enjoy the scenic sea journey. On arrival, transfer to your hotel and check in."
+        },
+        {
+          "type": "p",
+          "text": "Later, visit the famous Radhanagar Beach, known for its beautiful shoreline, clear waters and scenic sunset views."
+        },
+        {
+          "type": "p",
+          "text": "Spend a relaxing evening enjoying the beach atmosphere."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Havelock Island – Elephant Beach Excursion",
+      "overnight": "Havelock Island",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, proceed for an excursion to Elephant Beach, subject to ferry or boat availability and weather conditions."
+        },
+        {
+          "type": "p",
+          "text": "The beach is known for its clear waters and coral reef surroundings. Travellers can enjoy optional activities such as:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Snorkelling",
+            "Sea walking",
+            "Scuba diving",
+            "Other water activities offered by authorised operators"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Spend time enjoying the natural surroundings before returning to your hotel."
+        },
+        {
+          "type": "p",
+          "text": "The evening is free for leisure."
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "Havelock Island – Neil Island",
+      "overnight": "Neil Island",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, check out and transfer to the jetty for your ferry to Shaheed Dweep (Neil Island)."
+        },
+        {
+          "type": "p",
+          "text": "On arrival, transfer to your hotel and relax."
+        },
+        {
+          "type": "h",
+          "text": "Later, explore some of Neil Island's popular attractions:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Bharatpur Beach",
+            "Laxmanpur Beach",
+            "Natural Bridge (Howrah Bridge), subject to suitable tide conditions"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Enjoy the island's peaceful atmosphere and beautiful coastal scenery."
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "Neil Island – Port Blair",
+      "overnight": "Port Blair",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, enjoy some leisure time or visit nearby attractions depending on your ferry schedule."
+        },
+        {
+          "type": "p",
+          "text": "Later, transfer to the jetty and board your ferry back to Port Blair."
+        },
+        {
+          "type": "p",
+          "text": "On arrival, transfer to your hotel and check in."
+        },
+        {
+          "type": "p",
+          "text": "Spend the evening exploring local markets or shopping for souvenirs."
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "Port Blair – Ross Island and North Bay Excursion",
+      "overnight": "Port Blair",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, proceed for a boat excursion to Netaji Subhas Chandra Bose Island (formerly Ross Island) and North Bay, subject to ferry operations and weather conditions."
+        },
+        {
+          "type": "p",
+          "text": "At Netaji Subhas Chandra Bose Island, explore the historic ruins and enjoy the natural surroundings."
+        },
+        {
+          "type": "p",
+          "text": "North Bay is known for its marine life and optional water activities. Travellers may enjoy glass-bottom boat rides, snorkelling or other activities offered by authorised operators."
+        },
+        {
+          "type": "p",
+          "text": "Return to Port Blair in the afternoon."
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "Port Blair – Kolkata Departure",
+      "overnight": "",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After breakfast, check out from your hotel and transfer to Veer Savarkar International Airport for your return flight to Kolkata."
+        },
+        {
+          "type": "p",
+          "text": "Your memorable Andaman holiday comes to an end with beautiful memories of beaches, islands and the sea."
+        },
+        {
+          "type": "p",
+          "text": "Tour ends with happy memories!"
+        }
+      ]
+    }
+  ],
+  "extra_sections": [],
+  "best_time": {
+    "title": "Best Time to Visit Andaman",
+    "intro": [],
+    "seasons": [
+      {
+        "name": "October to May",
+        "text": "Generally a popular period for beach holidays, island sightseeing and water activities, subject to sea conditions."
+      },
+      {
+        "name": "November to February",
+        "text": "A popular time for pleasant weather and sightseeing."
+      },
+      {
+        "name": "March to May",
+        "text": "Often suitable for beach activities, although temperatures can be warmer."
+      },
+      {
+        "name": "June to September",
+        "text": "Monsoon conditions can affect ferry services, boat excursions and outdoor activities. Travellers should check weather conditions before confirming their trip."
+      }
+    ],
+    "notes": []
+  },
+  "faq_title": "Frequently Asked Questions – Andaman Tour Package",
+  "faq": [
+    {
+      "q": "How many days are sufficient for an Andaman trip?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Six nights and seven days is a good duration to cover Port Blair, Havelock and Neil Island comfortably."
+        }
+      ]
+    },
+    {
+      "q": "How can I reach Andaman from Kolkata?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Travellers can fly from Kolkata to Port Blair. Flight availability and schedules depend on the travel date."
+        }
+      ]
+    },
+    {
+      "q": "Which island is best for beaches in Andaman?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Havelock Island is especially popular for Radhanagar Beach and Elephant Beach. Neil Island is known for its peaceful beaches and scenic surroundings."
+        }
+      ]
+    },
+    {
+      "q": "Are ferry tickets included in the package?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Ferry tickets can be included in the customised package. The ferry operator, timing and ticket category should be confirmed before booking."
+        }
+      ]
+    },
+    {
+      "q": "Is scuba diving available in Andaman?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Yes. Scuba diving is offered by authorised operators at selected locations, subject to weather, sea conditions, safety requirements and availability."
+        }
+      ]
+    },
+    {
+      "q": "Is Andaman suitable for honeymoon couples?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Yes. Andaman is a popular honeymoon destination, with beautiful beaches, resorts, island excursions and romantic sunset experiences."
+        }
+      ]
+    },
+    {
+      "q": "Can senior citizens travel to Andaman?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Yes, but the itinerary should be planned carefully around ferry boarding, jetty access, walking requirements and hotel locations."
+        }
+      ]
+    },
+    {
+      "q": "Can this package be customised?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Yes. You can change the hotel category, number of nights, sightseeing and island combinations according to your requirements."
+        }
+      ]
+    },
+    {
+      "q": "Are water sports included in the package?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Water sports are generally optional unless specifically mentioned in the final quotation."
+        }
+      ]
+    },
+    {
+      "q": "Are permits required for Indian tourists visiting Andaman?",
+      "a": [
+        {
+          "type": "p",
+          "text": "Indian tourists generally do not need a general tourist entry permit for the main destinations in this itinerary. Certain protected or restricted areas have separate access rules."
+        }
+      ]
+    }
+  ],
+  "why": {
+    "title": "Why Book Your Andaman Holiday with The Holiday Affairs?",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "At The Holiday Affairs, we help you plan your island holiday with suitable hotels, ferry arrangements, transfers and sightseeing."
+      },
+      {
+        "type": "p",
+        "text": "Whether you are looking for a romantic beach resort, a comfortable family holiday or an adventure-filled island experience, we can customise your Andaman package according to your preferences."
+      },
+      {
+        "type": "p",
+        "text": "Enjoy the beauty of the Andaman Islands with a thoughtfully planned beach holiday. From the historic attractions of Port Blair to the beautiful beaches of Havelock and Neil Island, create memories that last a lifetime."
+      }
+    ]
+  },
+  "seo": {
+    "title": "Andaman Tour Package | 6 Nights 7 Days",
+    "description": "Explore Andaman on a 6 Nights 7 Days tour covering Port Blair, Havelock and Neil Island. Enjoy beautiful beaches, island sightseeing and optional water activities with The Holiday Affairs.",
+    "slug": "andaman-tour-package-6-nights-7-days"
+  },
+  "key": "andaman"
+}

@@ -1,4 +1,5 @@
 document.addEventListener("DOMContentLoaded", function () {
+  const ENQUIRED_KEY = "tha_enquiry_submitted";
   const modalHTML = `
         <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
             <div class="modal-dialog">
@@ -199,6 +200,7 @@ document.addEventListener("DOMContentLoaded", function () {
             document.getElementById("contactForm").classList.add("d-none");
             document.getElementById("contactForm").classList.remove("was-validated");
             if (charCount) charCount.textContent = "0";
+            try { localStorage.setItem(ENQUIRED_KEY, "1"); } catch (e) { /* storage unavailable */ }
           } else {
             responseIcon.className = "fa-solid fa-circle-xmark text-danger";
             responseTextContent.textContent =
@@ -283,10 +285,46 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   }
 
-  // Reset form when modal is opened
+  // Reset the form whenever the modal opens or closes; pre-fill the destination the visitor is looking at
   const contactModal = document.getElementById("contactModal");
   if (contactModal) {
-    contactModal.addEventListener("shown.bs.modal", resetContactForm);
+    contactModal.addEventListener("show.bs.modal", function (event) {
+      resetContactForm();
+      const trigger = event.relatedTarget;
+      const subject = (trigger && trigger.dataset && trigger.dataset.enquiry) || document.body.dataset.tour;
+      const field = document.getElementById("message");
+      if (subject && field) {
+        field.value = `I'm interested in the ${subject}. Please share the details.`;
+        if (charCount) charCount.textContent = field.value.length;
+      }
+      document.getElementById("contactModalLabel").textContent =
+        trigger || !autoPopupOpening ? "Contact Us" : "Plan Your Holiday With Us";
+      autoPopupOpening = false;
+    });
     contactModal.addEventListener("hidden.bs.modal", resetContactForm);
+  }
+
+  // Enquiry pop-up while scrolling: once per browser session, never after a successful enquiry
+  const POPUP_KEY = "tha_enquiry_popup_shown";
+  let autoPopupOpening = false;
+  const popupAllowed = () => {
+    try {
+      return !document.body.hasAttribute("data-no-popup") &&
+        !sessionStorage.getItem(POPUP_KEY) && !localStorage.getItem(ENQUIRED_KEY);
+    } catch (e) {
+      return false;
+    }
+  };
+  if (contactModal && popupAllowed()) {
+    const onScroll = function () {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      if (scrollable <= 0 || window.scrollY / scrollable < 0.4) return;
+      window.removeEventListener("scroll", onScroll);
+      if (document.querySelector(".modal.show") || !popupAllowed()) return;
+      try { sessionStorage.setItem(POPUP_KEY, "1"); } catch (e) { /* storage unavailable */ }
+      autoPopupOpening = true;
+      bootstrap.Modal.getOrCreateInstance(contactModal).show();
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
   }
 });
