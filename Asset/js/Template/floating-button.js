@@ -1,20 +1,18 @@
 document.addEventListener("DOMContentLoaded", function () {
-    const floatingPlaceholder = document.getElementById("floating-buttons-placeholder");
+  const placeholder = document.getElementById("floating-buttons-placeholder");
+  if (!placeholder) return;
 
-    if (floatingPlaceholder) {
-        floatingPlaceholder.innerHTML = `
-            <div class="floating-buttons">
-                <!-- WhatsApp Button -->
-                <a href="https://wa.me/918910324860?text=Hi!%20I%20am%20interested%20in%20your%20travel%20services."
-                    class="whatsapp-float animate-ring" target="_blank">
-                    <i class="fab fa-whatsapp"></i>
-                </a>
+  const cfg = window.THA_CONFIG || { phones: [{ tel: "+918910324860" }], whatsapp: "918910324860", whatsappDefaultText: "" };
+  const tourName = document.body.dataset.tour;
+  const text = tourName ? `Hi! I'm interested in the ${tourName}. Please share the details.` : cfg.whatsappDefaultText || "";
 
-                <!-- Call Button -->
-                <a href="tel:+918910324860" class="call-float animate-ring">
-                    <i class="fas fa-phone-alt"></i>
-                </a>
-            </div>
-        `;
-    }
+  placeholder.innerHTML = `
+    <div class="floating-buttons">
+      <a href="https://wa.me/${cfg.whatsapp}?text=${encodeURIComponent(text)}" class="whatsapp-float animate-ring" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+      </a>
+      <a href="tel:${cfg.phones[0].tel}" class="call-float animate-ring" aria-label="Call us">
+        <i class="fas fa-phone-alt" aria-hidden="true"></i>
+      </a>
+    </div>`;
 });
