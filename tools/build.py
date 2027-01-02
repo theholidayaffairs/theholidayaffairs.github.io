@@ -280,7 +280,7 @@ def render_tour(tour):
     if c["extra_sections"]:
         cols = "".join(f"""
               <div class="col-md-6"><div class="info-card h-100">
-                <h3 class="h5">{esc(nice_title(e['title']))}</h3>{render_blocks(e['blocks'], 'tick-list' if 'nclusion' in e['title'] else 'cross-list')}
+                <h3 class="h5">{esc(nice_title(e['title']))}</h3>{render_blocks(e['blocks'], 'tick-list' if ('nclusion' in e['title'] or 'Covered' in e['title']) else 'cross-list')}
               </div></div>""" for e in c["extra_sections"])
         extra = f"""
           <section class="tour-section" id="inclusions">

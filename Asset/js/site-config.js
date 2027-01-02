@@ -9,6 +9,12 @@ window.THA_CONFIG = {
    { "label": "Phone 1", "display": "+91 89103 24860", "tel": "+918910324860" },
     { "label": "Phone 2", "display": "+91 87773 65841", "tel": "+918777365841" }
   ],
+  "emails": [
+    "theholidayaffairs@gmail.com",
+    "theholidayaffairsenquires@gmail.com"
+  ],
+  "serviceArea": "Pan India",
+  "businessType": "Online Travel Agency",
   "whatsapp": "918910324860",
   "whatsappDefaultText": "Hi! I am interested in your travel services.",
   "addresses": [
