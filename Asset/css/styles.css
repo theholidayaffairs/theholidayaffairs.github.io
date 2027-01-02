@@ -547,7 +547,7 @@ figure { margin: 0; }
 
 /* ---------- Contact modal ---------- */
 .custom-blur {
-    background: url('../img/modal.jpg') center / cover no-repeat;
+    background: url('../img/tours/meghalaya/1.jpg') center / cover no-repeat;
     position: relative;
     color: #fff;
     border-radius: 16px;
