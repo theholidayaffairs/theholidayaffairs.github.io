@@ -35,29 +35,23 @@
   "tours": [
     { "key": "meghalaya", "name": "Meghalaya", "group": "northeast", "duration": "4N / 5D",
       "heading": "Meghalaya", "tagline": "The Sleeping Beauty",
-      "card": "Where the clouds come down to embrace the earth",
-      "images": { "1": "/Asset/img/destination/shillong.jpg", "2": "/Asset/img/destination/gallery/shillong/image1.jpeg",
-                  "3": "/Asset/img/destination/Cherrapunji.jpg", "4": "/Asset/img/destination/gallery/shillong/image2.jpeg",
-                  "5": "/Asset/img/destination/gallery/shillong/image3.jpeg", "6": "/Asset/img/destination/gallery/shillong/image4.jpeg",
-                  "7": "/Asset/img/destination/gallery/shillong/image5.jpeg", "8": "/Asset/img/destination/NorteastIndia.jpg" } },
+      "card": "Where the clouds come down to embrace the earth"
+    },
     { "key": "arunachal-pradesh", "name": "Arunachal Pradesh", "group": "northeast", "duration": "6N / 7D",
       "heading": "Arunachal Pradesh", "tagline": "Where the Mountains Touch the Sky",
-      "card": "The land of first light and endless wonder",
-      "images": { "1": "/Asset/img/destination/ArunachalPradesh.jpg" } },
+      "card": "The land of first light and endless wonder"
+    },
     { "key": "assam-kaziranga", "name": "Assam & Kaziranga", "group": "northeast", "duration": "5N / 6D",
       "heading": "Assam & Kaziranga", "tagline": "Where the River Meets the Wild",
-      "card": "Where the river meets the wild",
-      "images": { "1": "/Asset/img/destination/gallery/kaziranga/image3.jpg", "2": "/Asset/img/destination/gallery/kaziranga/image1.jpeg",
-                  "3": "/Asset/img/destination/gallery/kaziranga/image2.jpeg", "4": "/Asset/img/destination/assam&guwahati.jpeg" } },
+      "card": "Where the river meets the wild"
+    },
     { "key": "kaziranga-meghalaya", "name": "Kaziranga & Meghalaya", "group": "northeast", "duration": "5N / 6D",
       "heading": "Kaziranga & Meghalaya", "tagline": "The Untamed & Enchanted Combo",
-      "card": "Wildlife of Assam meets the misty hills of Meghalaya",
-      "images": { "1": "/Asset/img/destination/gallery/kaziranga/image1.jpeg", "2": "/Asset/img/destination/gallery/kaziranga/image2.jpeg",
-                  "3": "/Asset/img/destination/shillong.jpg", "4": "/Asset/img/destination/Cherrapunji.jpg" } },
+      "card": "Wildlife of Assam meets the misty hills of Meghalaya"
+    },
     { "key": "wari-chora-meghalaya", "name": "Wari Chora & Meghalaya", "group": "northeast", "duration": "5N / 6D",
       "heading": "Wari Chora & Meghalaya", "tagline": "The Hidden Gem of Northeast India",
       "card": "The hidden canyon and waterfalls of offbeat Meghalaya" },
-
     { "key": "kashmir", "name": "Kashmir", "group": "north", "duration": "6N / 7D",
       "heading": "Kashmir", "tagline": "Paradise on Earth",
       "card": "Valleys, lakes and spectacular mountain scenery" },
