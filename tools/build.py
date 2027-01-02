@@ -21,9 +21,10 @@ import json
 import os
 import re
 from urllib.parse import quote
+from reviews import render_review_section
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ASSET_VERSION = "3"
+ASSET_VERSION = "5"
 
 
 def read(path):
@@ -210,6 +211,7 @@ SCRIPTS = f"""
     <script src="/Asset/js/Template/floating-button.js?v={ASSET_VERSION}" defer></script>
     <script src="/Asset/js/Template/contact-modal.js?v={ASSET_VERSION}" defer></script>
     <script src="/Asset/js/site.js?v={ASSET_VERSION}" defer></script>
+    <script src="/Asset/js/Template/reviews.js?v={ASSET_VERSION}" defer></script>
 </body>
 </html>
 """
@@ -246,7 +248,7 @@ def json_ld(tour):
     return "".join(f'    <script type="application/ld+json">{json.dumps(o, ensure_ascii=False)}</script>\n' for o in objs)
 
 
-def render_tour(tour):
+def render_tour(tour, reviews):
     c = tour["content"]
     name = tour["name"]
     tour_label = f"{name} Tour Package ({tour['duration']})"
@@ -433,7 +435,8 @@ def render_tour(tour):
 """
     title = seo.get("title") or f"{name} Tour Package | The Holiday Affairs"
     desc = seo.get("description") or c["intro"][0][:155]
-    return head(title, desc, SITE + tour["url"], abs_url(img_src(tour, 1)), json_ld(tour)) + body + SCRIPTS
+    return (head(title, desc, SITE + tour["url"], abs_url(img_src(tour, 1)), json_ld(tour)) + body +
+            render_review_section(reviews) + SCRIPTS)
 
 
 def card(tour):
@@ -481,14 +484,21 @@ def render_home_cards(tours):
     return "".join(parts)
 
 
-def update_home(tours):
+def update_home(tours, reviews):
     index = read("index.html")
     start, end = "<!-- BUILD:DESTINATIONS -->", "<!-- /BUILD:DESTINATIONS -->"
     if start not in index or end not in index:
         raise SystemExit("index.html is missing the BUILD:DESTINATIONS markers")
     pre, rest = index.split(start, 1)
     _, post = rest.split(end, 1)
-    write("index.html", relativize(pre + start + render_home_cards(tours) + "\n    " + end + post, 0))
+    index = pre + start + render_home_cards(tours) + "\n    " + end + post
+    review_start, review_end = "<!-- BUILD:REVIEWS -->", "<!-- /BUILD:REVIEWS -->"
+    if review_start not in index or review_end not in index:
+        raise SystemExit("index.html is missing the BUILD:REVIEWS markers")
+    pre, rest = index.split(review_start, 1)
+    _, post = rest.split(review_end, 1)
+    index = pre + review_start + render_review_section(reviews) + "\n    " + review_end + post
+    write("index.html", relativize(index, 0))
 
 
 def placeholder_svg(name):
@@ -548,12 +558,13 @@ def sitemap(tours):
 
 def main():
     tours = load_tours()
+    reviews = json.loads(read("content/reviews.json"))
     for t in tours.values():
         write(f"Asset/img/tours/{t['key']}/placeholder.svg", placeholder_svg(t["name"]))
         if t["status"] == "live":
-            write(f"tours/{t['slug']}/index.html", relativize(render_tour(t), 2))
+            write(f"tours/{t['slug']}/index.html", relativize(render_tour(t, reviews), 2))
     write("Asset/js/tours-data.js", tours_data_js(tours))
-    update_home(tours)
+    update_home(tours, reviews)
     write("sitemap.xml", sitemap(tours))
     for old, target in REGISTRY["redirects"].items():
         target = target if target.startswith("/") else tours[target]["url"]

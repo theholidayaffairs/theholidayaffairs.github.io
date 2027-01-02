@@ -1,0 +1,50 @@
+{
+  "title": "What Our Travellers Say",
+  "intro": "Real feedback from customers who travelled with The Holiday Affairs.",
+  "reviews": [
+    {
+      "customerName": "Sarmistha Ghosh",
+      "image": "/Asset/img/reviews/sarmistha.png",
+      "tripTo": "Arunachal Pradesh",
+      "rating": 5,
+      "message": "Had an amazing experience exploring Arunachal Pradesh with Holiday Affairs! Everything was beautifully organised, from the travel arrangements to the stays and sightseeing. The breathtaking mountains, beautiful landscapes, and wonderful …",
+      "source": "Google"
+    },
+    {
+      "customerName": "RIMI CHAKRABORTY",
+      "image": "/Asset/img/reviews/rimi.png",
+      "tripTo": "Uttarakhand",
+      "rating": 5,
+      "message": "An amazing travel experience with excellent service, perfect arrangements, and unforgettable memories♥️",
+      "source": "Google"
+    },
+    {
+      "customerName": "Pami Chakraborty",
+      "tripTo": "Uttarakhand",
+      "rating": 5,
+      "message": "We really enjoyed our tour with this travel agency. They are very helpful and supportive throughout the journey. The rooms are good conditions according to our budget. Thank u for arranging such a nice tour.",
+      "source": "Google"
+    },
+    {
+      "customerName": "Anish Chattopadhyay",
+      "tripTo": "Uttarakhand",
+      "rating": 4,
+      "message": "Had a great experience. Everything was good,The room was nice, clean, and comfortable at an affordable price. The service was also very good, and overall, I had a pleasant experience. Definitely recommended!",
+      "source": "Google"
+    },
+    {
+      "customerName": "Indranil Nath",
+      "tripTo": "Meghalaya",
+      "rating": 5,
+      "message": "Our trip to Meghalaya was absolutely amazing, and Holiday Affairs made it truly memorable! From the breathtaking landscapes and scenic drives to the beautiful waterfalls, serene valleys, and warm hospitality, every moment was special. …",
+      "source": "Google"
+    },
+    {
+      "customerName": "Ankita Nath",
+      "tripTo": "Kolkata",
+      "rating": 5,
+      "message": "Waoww...experience...thank you for your great full service.😍 …",
+      "source": "Google"
+    }
+  ]
+}
